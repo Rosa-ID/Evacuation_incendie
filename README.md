@@ -1,10 +1,16 @@
 # Simulation de Zone Commerciale — Saint-Lazare · Passage du Havre
 
+POUR LANCER : 
+
+```bash
+python3 lancer.py
+```
+
 Projet combinant un **moteur de simulation en Python (`networkx`)** et une **interface graphique interactive en React / TypeScript / SVG**.
 
 ## Architecture du projet
 
-- `lancer.py` : **lanceur 100 % Python en local** (aucun besoin de Node.js ni Express une fois `dist/` compilé) — sert l'interface et appelle directement le moteur Python
+- `lancer.py` : **lanceur Python en local** (aucun besoin de Node.js ni Express une fois `dist/` compilé) — sert l'interface et appelle directement le moteur Python
 - `python/` : moteur de simulation Python d'origine
   - `graph.py` : chargement et validation du graphe orienté (`nx.DiGraph`)
   - `flux.py` : calcul des plus courts chemins Dijkstra multi-sources et simulation du flux de personnes
@@ -18,7 +24,6 @@ Projet combinant un **moteur de simulation en Python (`networkx`)** et une **int
 
 ---
 
-## Option recommandée — Lancer en local 100 % Python (sans Node.js)
 
 ### Prérequis
 - **Python 3.10+** (aucune installation Node.js requise si le dossier `dist/` est présent)
@@ -28,6 +33,11 @@ Projet combinant un **moteur de simulation en Python (`networkx`)** et une **int
 ```bash
 pip install -r python/requirements.txt
 ```
+
+## Installer séparément les paquet demandé mathlib et netwokx avec ces commandes dans votre terminal. 
+
+python -m pip install networkx 
+python -m pip install matplotlib
 
 ### 2. Démarrer l'application complète
 
@@ -41,11 +51,10 @@ Le script démarre sur `http://127.0.0.1:8000` et ouvre automatiquement votre na
 
 ---
 
-## Mode développeur (si vous modifiez l'interface React/TS)
+Si jamais le fichier build est introuvable 
 
 ```bash
 npm install
-npm run dev
 ```
 
 Puis ouvrez **http://localhost:3000**.
