@@ -1,0 +1,6 @@
+{
+  "name": "Zone Commerciale — Simulation de Graphe",
+  "description": "Modélisation et simulation interactive de flux de personnes, d'évacuation PMR et de propagation d'incendie sur le graphe Gare Saint-Lazare — Passage du Havre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
