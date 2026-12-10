@@ -1,0 +1,18 @@
+{
+  "centres": [
+    "Gare Saint-Lazare",
+    "Passage du Havre",
+    "Westfield Forum des Halles",
+    "Bercy Village",
+    "Italie Deux"
+  ],
+  "proprietes": [
+    { "proprietaire": "Altarea", "centre": "Gare Saint-Lazare", "part": 0.60 },
+    { "proprietaire": "Altarea", "centre": "Bercy Village", "part": 0.70 },
+    { "proprietaire": "Eurocommercial", "centre": "Passage du Havre", "part": 0.65 },
+    { "proprietaire": "Eurocommercial", "centre": "Gare Saint-Lazare", "part": 0.25 },
+    { "proprietaire": "URW", "centre": "Westfield Forum des Halles", "part": 0.80 },
+    { "proprietaire": "URW", "centre": "Passage du Havre", "part": 0.20 },
+    { "proprietaire": "Hammerson", "centre": "Italie Deux", "part": 0.75 }
+  ]
+}
