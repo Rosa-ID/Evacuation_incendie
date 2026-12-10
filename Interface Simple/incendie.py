@@ -4,7 +4,7 @@ from flux import pas_de_simulation_flux
 
 
 def reinitialiser_incendie(G: nx.DiGraph):
-    """[MODIF] Remet à zéro l'état incendie de tout le graphe sans relire le JSON."""
+   
     for _, attr in G.nodes(data=True):          # Parcourt tous les nœuds
         attr["niveau_fumee"] = 0.0              # Remet la fumée à 0 %
         # Remet le statut initial ("sortie" pour les sorties, "libre" pour le reste)
